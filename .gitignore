@@ -1,0 +1,8 @@
+# Python / conda
+__pycache__/
+*.pyc
+
+# dbt (belt-and-suspenders, job_market_elt/.gitignore already covers these locally)
+job_market_elt/target/
+job_market_elt/dbt_packages/
+job_market_elt/logs/
