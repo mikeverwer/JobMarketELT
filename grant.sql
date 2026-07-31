@@ -1,0 +1,1 @@
+GRANT `roles/bigquery.dataEditor` ON SCHEMA `job-market-elt`.job_search_raw TO "serviceAccount:n8n-bigquery-writer@job-market-elt.iam.gserviceaccount.com"

@@ -6,3 +6,6 @@ __pycache__/
 job_market_elt/target/
 job_market_elt/dbt_packages/
 job_market_elt/logs/
+
+# 
+secrets/
